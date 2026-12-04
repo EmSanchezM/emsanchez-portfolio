@@ -13,11 +13,11 @@ export const categories = {
 } as const;
 
 export const services = {
-  website: "Website with contact",
-  catalog: "Product catalog & quotes",
-  menu: "Digital menu, orders & reservations",
-  automation: "Custom automation",
-  other: "Something else",
+  website: "Get found and contacted",
+  catalog: "Quotes without phone calls",
+  menu: "Orders and reservations",
+  automation: "Notifications and repetitive tasks",
+  other: "Another task",
 } as const;
 
 export type Category = keyof typeof categories;

@@ -15,7 +15,7 @@ const en = {
 
   "meta.servicesTitle": "Services for businesses | Elvin Sanchez",
   "meta.servicesDescription":
-    "Websites, product catalogs, digital menus, and custom automation for small businesses. Tell me about your business and get a proposal.",
+    "I take repetitive work off your plate: inquiries, quotes, orders, reservations, and customer updates, done every day without you watching over it.",
 
   "layout.skipLink": "Skip to main content",
 
@@ -116,7 +116,7 @@ const es: Record<UIKey, string> = {
 
   "meta.servicesTitle": "Servicios para negocios | Elvin Sánchez",
   "meta.servicesDescription":
-    "Páginas web, catálogos de productos, menús digitales y automatización a la medida para negocios en Honduras. Cuénteme de su negocio y reciba una propuesta.",
+    "Le quito de encima las tareas repetitivas de su negocio: consultas, cotizaciones, pedidos, reservas y avisos a clientes, resueltos todos los días sin que usted esté pendiente.",
 
   "layout.skipLink": "Saltar al contenido principal",
 

@@ -1,32 +1,32 @@
 {
   "hero": {
     "label": "Servicios para negocios",
-    "title": "Que sus clientes lo encuentren y le escriban más fácil.",
-    "description": "Soy Elvin Sánchez, ingeniero de software en Honduras. Ayudo a negocios locales a tener presencia en internet y a automatizar tareas del día a día: menos llamadas sin responder, menos pedidos perdidos y más clientes atendidos.",
-    "cta": "Cuénteme de su negocio"
+    "title": "Usted atiende su negocio. Las tareas repetitivas quedan resueltas.",
+    "description": "Soy Elvin Sánchez, ingeniero de software en Honduras. No le vendo un programa para que aprenda a usarlo: le entrego la tarea resuelta. Responder consultas, enviar cotizaciones, tomar pedidos o avisar a sus clientes, funcionando todos los días sin que usted tenga que estar pendiente.",
+    "cta": "Cuénteme qué tarea le quita más tiempo"
   },
   "offers": {
-    "title": "Lo que puedo hacer por su negocio",
+    "title": "Tareas que puedo quitarle de encima",
     "items": [
       {
-        "title": "Página web con contacto",
-        "description": "Una página profesional con sus servicios, horarios, ubicación y un formulario para que los clientes le escriban.",
+        "title": "Clientes que lo encuentran y le escriben",
+        "description": "Sus servicios, horarios y ubicación en internet, con un formulario que le trae las consultas ordenadas. Usted solo responde a quien ya está interesado.",
         "idealFor": "Talleres, clínicas, salones y servicios profesionales"
       },
       {
-        "title": "Catálogo y cotizaciones",
-        "description": "Sus productos en línea para que el cliente consulte disponibilidad y pida una cotización sin tener que llamar.",
+        "title": "Cotizaciones que salen sin llamadas",
+        "description": "Sus clientes revisan productos y disponibilidad y piden la cotización en línea. A usted le llega la solicitud completa, lista para responder.",
         "idealFor": "Ferreterías, tiendas y distribuidoras"
       },
       {
-        "title": "Menú digital, pedidos y reservas",
-        "description": "Su menú siempre actualizado, con pedidos y reservas que le llegan ordenados en lugar de perderse entre llamadas.",
+        "title": "Pedidos y reservas que no se pierden",
+        "description": "Su menú siempre al día, y los pedidos y reservas le llegan anotados en lugar de perderse entre llamadas y mensajes.",
         "idealFor": "Restaurantes, cafeterías y bares"
       },
       {
-        "title": "Automatización a la medida",
-        "description": "Avisos automáticos a clientes, control de citas, inventario o reportes. Si una tarea se repite todos los días, probablemente se puede automatizar.",
-        "idealFor": "Cualquier negocio con procesos manuales"
+        "title": "Avisos y controles que se hacen solos",
+        "description": "Avisarle al cliente que su vehículo está listo, recordar citas, controlar inventario o armar el reporte del día. Si una tarea se repite, la dejo funcionando sola.",
+        "idealFor": "Cualquier negocio con tareas manuales"
       }
     ]
   },
@@ -34,16 +34,16 @@
     "title": "Cómo trabajamos",
     "steps": [
       {
-        "title": "Conversamos",
-        "description": "Me cuenta cómo funciona su negocio y qué le quita más tiempo. Sin compromiso."
+        "title": "Me cuenta qué tarea le quita tiempo",
+        "description": "Conversamos sobre su día a día y elegimos la tarea que más le conviene resolver primero. Sin compromiso."
       },
       {
-        "title": "Le propongo una solución",
-        "description": "Le explico qué haría, cuánto tiempo toma y cuánto cuesta, en palabras simples."
+        "title": "Le propongo el resultado",
+        "description": "Le explico qué va a quedar resuelto, en cuánto tiempo y a qué precio, en palabras simples."
       },
       {
-        "title": "Lo construyo y lo acompaño",
-        "description": "Entrego el proyecto funcionando, le enseño a usarlo y quedo disponible para ajustes."
+        "title": "Lo dejo funcionando",
+        "description": "Entrego la solución andando, la probamos con sus clientes reales y quedo disponible para ajustes."
       }
     ]
   },
@@ -52,32 +52,32 @@
     "items": [
       {
         "question": "¿Cuánto cuesta?",
-        "answer": "Depende de lo que su negocio necesite. Después de conversar le envío una propuesta con el precio cerrado, sin sorpresas."
+        "answer": "Depende de la tarea que quiera resolver. Después de conversar le envío una propuesta con precio cerrado por el resultado, sin sorpresas."
       },
       {
         "question": "¿Cuánto tiempo toma?",
-        "answer": "Una página web sencilla puede estar lista en pocas semanas. Los proyectos más grandes se entregan por etapas para que empiece a usarlos pronto."
+        "answer": "Las tareas sencillas pueden quedar resueltas en pocas semanas. Las más grandes se entregan por etapas para que vea resultados pronto."
       },
       {
-        "question": "No sé nada de tecnología, ¿es un problema?",
-        "answer": "Para nada. Usted conoce su negocio; yo me encargo de la parte técnica y le explico todo en lenguaje sencillo."
+        "question": "¿Tengo que aprender a usar un programa?",
+        "answer": "No. La idea es que la tarea se haga sola. Si hay algo que usted deba revisar, se lo dejo tan simple como leer un mensaje."
       },
       {
         "question": "¿Qué pasa después de la entrega?",
-        "answer": "Le enseño a usar lo que construimos y quedo disponible para dudas, ajustes y mejoras."
+        "answer": "Quedo disponible para dudas y ajustes. Y si aparece otra tarea que se pueda resolver, la vemos juntos."
       }
     ]
   },
   "form": {
-    "title": "Cuénteme de su negocio",
+    "title": "Cuénteme qué tarea quiere resolver",
     "description": "Complete el formulario y le respondo por correo en menos de 48 horas.",
     "name": "Su nombre",
     "business": "Nombre del negocio",
     "email": "Correo electrónico",
     "phone": "Teléfono (opcional)",
     "category": "Tipo de negocio",
-    "service": "¿Qué le interesa?",
-    "message": "¿Qué le gustaría mejorar?",
+    "service": "¿Qué tarea quiere quitarse de encima?",
+    "message": "¿Cómo lo resuelve hoy?",
     "messagePlaceholder": "Por ejemplo: los clientes llaman para preguntar precios y no damos abasto.",
     "choose": "Seleccione una opción",
     "submit": "Enviar mensaje",
@@ -97,11 +97,11 @@
       "other": "Otro"
     },
     "services": {
-      "website": "Página web con contacto",
-      "catalog": "Catálogo y cotizaciones",
-      "menu": "Menú digital, pedidos y reservas",
-      "automation": "Automatización a la medida",
-      "other": "Otra cosa"
+      "website": "Que me encuentren y me escriban",
+      "catalog": "Cotizaciones sin llamadas",
+      "menu": "Pedidos y reservas",
+      "automation": "Avisos y tareas repetitivas",
+      "other": "Otra tarea"
     }
   }
 }

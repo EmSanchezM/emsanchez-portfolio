@@ -65,7 +65,7 @@ test("email subject carries category and service; reply goes to the lead", () =>
   });
   assert.equal(
     email.subject,
-    "[Lead] Hardware store · Product catalog & quotes — Ferretería Cáceres",
+    "[Lead] Hardware store · Quotes without phone calls — Ferretería Cáceres",
   );
   assert.equal(email.reply_to, "ana@example.com");
   assert.equal(email.to, "owner@example.com");
