@@ -1,0 +1,107 @@
+{
+  "hero": {
+    "label": "Servicios para negocios",
+    "title": "Que sus clientes lo encuentren y le escriban más fácil.",
+    "description": "Soy Elvin Sánchez, ingeniero de software en Honduras. Ayudo a negocios locales a tener presencia en internet y a automatizar tareas del día a día: menos llamadas sin responder, menos pedidos perdidos y más clientes atendidos.",
+    "cta": "Cuénteme de su negocio"
+  },
+  "offers": {
+    "title": "Lo que puedo hacer por su negocio",
+    "items": [
+      {
+        "title": "Página web con contacto",
+        "description": "Una página profesional con sus servicios, horarios, ubicación y un formulario para que los clientes le escriban.",
+        "idealFor": "Talleres, clínicas, salones y servicios profesionales"
+      },
+      {
+        "title": "Catálogo y cotizaciones",
+        "description": "Sus productos en línea para que el cliente consulte disponibilidad y pida una cotización sin tener que llamar.",
+        "idealFor": "Ferreterías, tiendas y distribuidoras"
+      },
+      {
+        "title": "Menú digital, pedidos y reservas",
+        "description": "Su menú siempre actualizado, con pedidos y reservas que le llegan ordenados en lugar de perderse entre llamadas.",
+        "idealFor": "Restaurantes, cafeterías y bares"
+      },
+      {
+        "title": "Automatización a la medida",
+        "description": "Avisos automáticos a clientes, control de citas, inventario o reportes. Si una tarea se repite todos los días, probablemente se puede automatizar.",
+        "idealFor": "Cualquier negocio con procesos manuales"
+      }
+    ]
+  },
+  "process": {
+    "title": "Cómo trabajamos",
+    "steps": [
+      {
+        "title": "Conversamos",
+        "description": "Me cuenta cómo funciona su negocio y qué le quita más tiempo. Sin compromiso."
+      },
+      {
+        "title": "Le propongo una solución",
+        "description": "Le explico qué haría, cuánto tiempo toma y cuánto cuesta, en palabras simples."
+      },
+      {
+        "title": "Lo construyo y lo acompaño",
+        "description": "Entrego el proyecto funcionando, le enseño a usarlo y quedo disponible para ajustes."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Cuánto cuesta?",
+        "answer": "Depende de lo que su negocio necesite. Después de conversar le envío una propuesta con el precio cerrado, sin sorpresas."
+      },
+      {
+        "question": "¿Cuánto tiempo toma?",
+        "answer": "Una página web sencilla puede estar lista en pocas semanas. Los proyectos más grandes se entregan por etapas para que empiece a usarlos pronto."
+      },
+      {
+        "question": "No sé nada de tecnología, ¿es un problema?",
+        "answer": "Para nada. Usted conoce su negocio; yo me encargo de la parte técnica y le explico todo en lenguaje sencillo."
+      },
+      {
+        "question": "¿Qué pasa después de la entrega?",
+        "answer": "Le enseño a usar lo que construimos y quedo disponible para dudas, ajustes y mejoras."
+      }
+    ]
+  },
+  "form": {
+    "title": "Cuénteme de su negocio",
+    "description": "Complete el formulario y le respondo por correo en menos de 48 horas.",
+    "name": "Su nombre",
+    "business": "Nombre del negocio",
+    "email": "Correo electrónico",
+    "phone": "Teléfono (opcional)",
+    "category": "Tipo de negocio",
+    "service": "¿Qué le interesa?",
+    "message": "¿Qué le gustaría mejorar?",
+    "messagePlaceholder": "Por ejemplo: los clientes llaman para preguntar precios y no damos abasto.",
+    "choose": "Seleccione una opción",
+    "submit": "Enviar mensaje",
+    "sending": "Enviando…",
+    "success": "¡Gracias! Recibí su mensaje y le responderé pronto.",
+    "invalid": "Revise los campos marcados e inténtelo de nuevo.",
+    "captcha": "No pudimos verificar el envío. Recargue la página e inténtelo de nuevo.",
+    "error": "No se pudo enviar el mensaje. Inténtelo más tarde o escríbame a emsanchez891@gmail.com.",
+    "categories": {
+      "auto-repair": "Taller automotriz",
+      "hardware-store": "Ferretería",
+      "restaurant": "Restaurante o comida",
+      "retail": "Tienda",
+      "health": "Clínica o salud",
+      "beauty": "Belleza o bienestar",
+      "professional-services": "Servicios profesionales",
+      "other": "Otro"
+    },
+    "services": {
+      "website": "Página web con contacto",
+      "catalog": "Catálogo y cotizaciones",
+      "menu": "Menú digital, pedidos y reservas",
+      "automation": "Automatización a la medida",
+      "other": "Otra cosa"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "hero": {
+    "label": "Services for businesses",
+    "title": "Make it easy for customers to find you and reach out.",
+    "description": "I'm Elvin Sanchez, a software engineer based in Honduras. I help businesses get online and automate everyday work: fewer missed calls, fewer lost orders, and more customers served.",
+    "cta": "Tell me about your business"
+  },
+  "offers": {
+    "title": "What I can do for your business",
+    "items": [
+      {
+        "title": "Website with contact",
+        "description": "A professional site with your services, hours, location, and a form so customers can reach you.",
+        "idealFor": "Repair shops, clinics, salons, and professional services"
+      },
+      {
+        "title": "Product catalog & quotes",
+        "description": "Your products online so customers can check availability and request a quote without calling.",
+        "idealFor": "Hardware stores, shops, and distributors"
+      },
+      {
+        "title": "Digital menu, orders & reservations",
+        "description": "An always up-to-date menu with orders and reservations that arrive organized instead of getting lost between calls.",
+        "idealFor": "Restaurants, cafés, and bars"
+      },
+      {
+        "title": "Custom automation",
+        "description": "Automatic customer updates, appointment scheduling, inventory, or reports. If a task repeats every day, it can probably be automated.",
+        "idealFor": "Any business with manual processes"
+      }
+    ]
+  },
+  "process": {
+    "title": "How we work",
+    "steps": [
+      {
+        "title": "We talk",
+        "description": "You tell me how your business runs and what takes up most of your time. No commitment."
+      },
+      {
+        "title": "I propose a solution",
+        "description": "I explain what I would build, how long it takes, and what it costs, in plain words."
+      },
+      {
+        "title": "I build it and support you",
+        "description": "I deliver a working project, show you how to use it, and stay available for adjustments."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "How much does it cost?",
+        "answer": "It depends on what your business needs. After we talk, I send you a proposal with a fixed price, no surprises."
+      },
+      {
+        "question": "How long does it take?",
+        "answer": "A simple website can be ready in a few weeks. Larger projects are delivered in stages so you can start using them early."
+      },
+      {
+        "question": "I'm not technical. Is that a problem?",
+        "answer": "Not at all. You know your business; I take care of the technical side and explain everything in plain language."
+      },
+      {
+        "question": "What happens after delivery?",
+        "answer": "I show you how to use what we built and stay available for questions, adjustments, and improvements."
+      }
+    ]
+  },
+  "form": {
+    "title": "Tell me about your business",
+    "description": "Fill out the form and I'll reply by email within 48 hours.",
+    "name": "Your name",
+    "business": "Business name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "category": "Type of business",
+    "service": "What are you interested in?",
+    "message": "What would you like to improve?",
+    "messagePlaceholder": "For example: customers call to ask for prices and we can't keep up.",
+    "choose": "Select an option",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "success": "Thank you! I got your message and will reply soon.",
+    "invalid": "Please check the highlighted fields and try again.",
+    "captcha": "We couldn't verify the submission. Reload the page and try again.",
+    "error": "The message could not be sent. Try again later or email me at emsanchez891@gmail.com.",
+    "categories": {
+      "auto-repair": "Auto repair",
+      "hardware-store": "Hardware store",
+      "restaurant": "Restaurant or food",
+      "retail": "Retail store",
+      "health": "Clinic or health",
+      "beauty": "Beauty or wellness",
+      "professional-services": "Professional services",
+      "other": "Other"
+    },
+    "services": {
+      "website": "Website with contact",
+      "catalog": "Product catalog & quotes",
+      "menu": "Digital menu, orders & reservations",
+      "automation": "Custom automation",
+      "other": "Something else"
+    }
+  }
+}

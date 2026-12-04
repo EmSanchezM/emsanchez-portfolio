@@ -1,0 +1,392 @@
+---
+import { getServices } from "@/i18n/data";
+import { getLocale } from "@/i18n/ui";
+import { TURNSTILE_SITE_KEY } from "@/config/contact";
+
+const locale = getLocale(Astro.currentLocale);
+const { hero, offers, process, faq, form } = getServices(locale);
+const categoryOptions = Object.entries(form.categories);
+const serviceOptions = Object.entries(form.services);
+---
+
+<header class="services-hero">
+  <div class="container">
+    <p class="services__label">{hero.label}</p>
+    <h1 class="services-hero__title">{hero.title}</h1>
+    <p class="services-hero__description">{hero.description}</p>
+    <a href="#contact-form" class="btn btn--primary">{hero.cta}</a>
+  </div>
+</header>
+
+<section class="section" aria-labelledby="offers-title">
+  <div class="container">
+    <h2 class="services__heading" id="offers-title">{offers.title}</h2>
+    <ul class="offers">
+      {
+        offers.items.map((offer) => (
+          <li class="offer">
+            <h3 class="offer__title">{offer.title}</h3>
+            <p class="offer__description">{offer.description}</p>
+            <p class="offer__ideal">{offer.idealFor}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="process-title">
+  <div class="container">
+    <h2 class="services__heading" id="process-title">{process.title}</h2>
+    <ol class="steps">
+      {
+        process.steps.map((step, i) => (
+          <li class="step">
+            <span class="step__number" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+            <h3 class="step__title">{step.title}</h3>
+            <p>{step.description}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="faq-title">
+  <div class="container">
+    <h2 class="services__heading" id="faq-title">{faq.title}</h2>
+    <div class="faq">
+      {
+        faq.items.map((item) => (
+          <details class="faq__item">
+            <summary class="faq__question">{item.question}</summary>
+            <p class="faq__answer">{item.answer}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact-form" aria-labelledby="form-title">
+  <div class="container">
+    <div class="lead-card">
+      <h2 class="services__heading" id="form-title">{form.title}</h2>
+      <p class="lead-card__description">{form.description}</p>
+
+      <form
+        class="lead-form"
+        id="lead-form"
+        action="/api/contact"
+        method="post"
+        novalidate
+        data-sending={form.sending}
+        data-success={form.success}
+        data-invalid={form.invalid}
+        data-captcha={form.captcha}
+        data-error={form.error}
+      >
+        <label class="field">
+          <span class="field__label">{form.name}</span>
+          <input class="field__control" name="name" autocomplete="name" maxlength="100" required />
+        </label>
+        <label class="field">
+          <span class="field__label">{form.business}</span>
+          <input class="field__control" name="business" autocomplete="organization" maxlength="120" required />
+        </label>
+        <label class="field">
+          <span class="field__label">{form.email}</span>
+          <input class="field__control" name="email" type="email" autocomplete="email" maxlength="254" required />
+        </label>
+        <label class="field">
+          <span class="field__label">{form.phone}</span>
+          <input class="field__control" name="phone" type="tel" autocomplete="tel" maxlength="30" />
+        </label>
+        <label class="field">
+          <span class="field__label">{form.category}</span>
+          <select class="field__control" name="category" required>
+            <option value="" selected disabled>{form.choose}</option>
+            {categoryOptions.map(([value, label]) => <option value={value}>{label}</option>)}
+          </select>
+        </label>
+        <label class="field">
+          <span class="field__label">{form.service}</span>
+          <select class="field__control" name="service" required>
+            <option value="" selected disabled>{form.choose}</option>
+            {serviceOptions.map(([value, label]) => <option value={value}>{label}</option>)}
+          </select>
+        </label>
+        <label class="field field--wide">
+          <span class="field__label">{form.message}</span>
+          <textarea
+            class="field__control"
+            name="message"
+            rows="5"
+            maxlength="2000"
+            placeholder={form.messagePlaceholder}
+            required></textarea>
+        </label>
+
+        <!-- Honeypot: hidden from people, bots fill it. -->
+        <div class="lead-form__trap" aria-hidden="true">
+          <label>Website <input name="website" tabindex="-1" autocomplete="off" /></label>
+        </div>
+
+        <div class="cf-turnstile field--wide" data-sitekey={TURNSTILE_SITE_KEY} data-theme="dark" data-language={locale}></div>
+
+        <div class="lead-form__footer field--wide">
+          <button type="submit" class="btn btn--primary">{form.submit}</button>
+          <p class="lead-form__status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+<script>
+  type TurnstileWindow = Window & { turnstile?: { reset: () => void } };
+
+  const leadForm = document.querySelector<HTMLFormElement>("#lead-form");
+
+  leadForm?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const form = event.currentTarget as HTMLFormElement;
+    const status = form.querySelector<HTMLElement>(".lead-form__status")!;
+    const button = form.querySelector<HTMLButtonElement>("button[type=submit]")!;
+    const messages = form.dataset;
+
+    form.querySelectorAll("[aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
+    const missing = [...form.querySelectorAll<HTMLInputElement>(".field__control")].filter(
+      (control) => !control.checkValidity(),
+    );
+    if (missing.length > 0) {
+      missing.forEach((control) => control.setAttribute("aria-invalid", "true"));
+      missing[0].focus();
+      status.textContent = messages.invalid ?? "";
+      return;
+    }
+
+    button.disabled = true;
+    status.textContent = messages.sending ?? "";
+    try {
+      const res = await fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" },
+      });
+      const body = (await res.json().catch(() => ({}))) as { error?: string; fields?: string[] };
+      if (res.ok) {
+        form.reset();
+        status.textContent = messages.success ?? "";
+      } else if (body.error === "invalid") {
+        body.fields?.forEach((name) => {
+          const field = form.elements.namedItem(name);
+          if (field instanceof Element) field.setAttribute("aria-invalid", "true");
+        });
+        status.textContent = messages.invalid ?? "";
+      } else if (body.error === "captcha") {
+        status.textContent = messages.captcha ?? "";
+      } else {
+        status.textContent = messages.error ?? "";
+      }
+    } catch {
+      status.textContent = messages.error ?? "";
+    } finally {
+      (window as TurnstileWindow).turnstile?.reset();
+      button.disabled = false;
+    }
+  });
+</script>
+
+<style>
+  .services-hero {
+    padding-top: 16rem;
+    padding-bottom: 4rem;
+  }
+
+  .services__label {
+    font-size: var(--fs-label-sm);
+    color: var(--secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    margin-bottom: 1.6rem;
+  }
+
+  .services-hero__title {
+    font-size: clamp(3.5rem, 6vw, 6rem);
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+    max-width: 22ch;
+    margin-bottom: 2.4rem;
+  }
+
+  .services-hero__description {
+    font-size: var(--fs-body-lg);
+    max-width: 62ch;
+    margin-bottom: 4rem;
+  }
+
+  .services__heading {
+    font-size: clamp(2.6rem, 4vw, var(--fs-headline-lg));
+    letter-spacing: -0.03em;
+    margin-bottom: 3.2rem;
+  }
+
+  .offers {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.4rem;
+  }
+
+  .offer {
+    background-color: var(--surface-container-low);
+    border-radius: 1.6rem;
+    padding: 3.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .offer__title {
+    font-size: var(--fs-title-lg);
+  }
+
+  .offer__description {
+    flex-grow: 1;
+  }
+
+  .offer__ideal {
+    font-size: var(--fs-label-md);
+    color: var(--secondary);
+  }
+
+  .steps {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr));
+    gap: 3.2rem;
+  }
+
+  .step__number {
+    font-family: var(--ff-headline);
+    font-size: var(--fs-headline-md);
+    font-weight: var(--fw-bold);
+    color: var(--primary);
+  }
+
+  .step__title {
+    font-size: var(--fs-title-lg);
+    margin: 0.8rem 0;
+  }
+
+  .faq {
+    display: grid;
+    gap: 1.2rem;
+    max-width: 80rem;
+  }
+
+  .faq__item {
+    background-color: var(--surface-container-low);
+    border-radius: 1.2rem;
+    padding: 2rem 2.4rem;
+  }
+
+  .faq__question {
+    cursor: pointer;
+    font-family: var(--ff-headline);
+    font-weight: var(--fw-semibold);
+    font-size: var(--fs-body-lg);
+    color: var(--on-surface);
+  }
+
+  .faq__answer {
+    margin-top: 1.2rem;
+  }
+
+  .lead-card {
+    background-color: var(--surface-container-low);
+    border-radius: 2.4rem;
+    padding: 6rem 4rem;
+  }
+
+  .lead-card__description {
+    margin: -2rem 0 3.2rem;
+  }
+
+  .lead-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem 2.4rem;
+  }
+
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .field--wide {
+    grid-column: 1 / -1;
+  }
+
+  .field__label {
+    font-size: var(--fs-label-md);
+    color: var(--on-surface);
+  }
+
+  .field__control {
+    font: inherit;
+    color: var(--on-surface);
+    background-color: var(--surface-container-high);
+    border: 1px solid var(--outline-variant);
+    border-radius: 0.8rem;
+    padding: 1.2rem 1.4rem;
+  }
+
+  .field__control:focus-visible {
+    border-color: var(--primary);
+  }
+
+  .field__control[aria-invalid="true"] {
+    border-color: #ffb4ab;
+  }
+
+  .lead-form__trap {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .lead-form__footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .lead-form__footer .btn:disabled {
+    opacity: 0.6;
+    cursor: progress;
+  }
+
+  .lead-form__status {
+    color: var(--on-surface);
+  }
+
+  @media screen and (max-width: 640px) {
+    .lead-card {
+      padding: 4rem 2rem;
+      border-radius: 1.6rem;
+    }
+
+    .offers,
+    .lead-form {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

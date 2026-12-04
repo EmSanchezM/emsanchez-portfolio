@@ -20,6 +20,9 @@ const switchHref = localizePath(otherLocale, stripLocale(Astro.url.pathname));
       <li class="dock__item">
         <a href={localizePath(locale, "/#contact")} class="dock__link">{t("nav.contact")}</a>
       </li>
+      <li class="dock__item">
+        <a href={localizePath(locale, "/services")} class="dock__link">{t("nav.services")}</a>
+      </li>
     </ul>
     <a href={localizePath(locale, "/resume")} class="dock__menu-cta">{t("nav.resume")}</a>
   </div>
