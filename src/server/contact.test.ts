@@ -10,7 +10,7 @@ const valid = {
   category: "hardware-store",
   service: "catalog",
   message: "We want customers to request quotes online.",
-  website: "",
+  contact_ref: "",
 };
 
 test("accepts a complete lead and trims its fields", () => {
@@ -46,7 +46,7 @@ test("rejects fields over their length limit", () => {
 });
 
 test("flags a filled honeypot as spam", () => {
-  const result = validateLead({ ...valid, website: "http://spam.example" });
+  const result = validateLead({ ...valid, contact_ref: "http://spam.example" });
   assert.equal(result.ok, false);
   assert.equal(!result.ok && result.spam, true);
 });

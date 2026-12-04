@@ -4,10 +4,10 @@
 export const categories = {
   "auto-repair": "Auto repair",
   "hardware-store": "Hardware store",
-  restaurant: "Restaurant / food",
+  restaurant: "Restaurant or food",
   retail: "Retail store",
-  health: "Clinic / health",
-  beauty: "Beauty / wellness",
+  health: "Clinic or health",
+  beauty: "Beauty or wellness",
   "professional-services": "Professional services",
   other: "Other",
 } as const;
@@ -16,7 +16,7 @@ export const services = {
   website: "Website with contact",
   catalog: "Product catalog & quotes",
   menu: "Digital menu, orders & reservations",
-  automation: "Process automation",
+  automation: "Custom automation",
   other: "Something else",
 } as const;
 
@@ -44,8 +44,9 @@ const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const has = (record: object, key: string) => Object.hasOwn(record, key);
 
 export function validateLead(input: Record<string, unknown>): LeadResult {
-  // Honeypot: hidden from people, filled by bots.
-  if (typeof input.website === "string" && input.website.trim() !== "") {
+  // Honeypot: hidden from people, filled by bots. The name avoids autofill
+  // heuristics (url, website, company) so browsers never fill it for a person.
+  if (typeof input.contact_ref === "string" && input.contact_ref.trim() !== "") {
     return { ok: false, errors: [], spam: true };
   }
 

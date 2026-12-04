@@ -62,11 +62,15 @@ for (const locale of locales) {
   }
 }
 
-// The form's option labels must cover exactly the values /api/contact accepts.
-function assertSameKeys(expected: object, actual: object, where: string): void {
+// The form's options must be exactly the values /api/contact accepts, and the
+// English labels must match the labels the lead email uses.
+function assertSameKeys(expected: Record<string, string>, actual: Record<string, string>, where: string): void {
   const want = Object.keys(expected).sort().join(",");
   const got = Object.keys(actual).sort().join(",");
   if (want !== got) throw new Error(`services form: ${where} keys must be ${want} (got ${got})`);
+  for (const [key, label] of Object.entries(expected)) {
+    if (actual[key] !== label) throw new Error(`services form: ${where}.${key} must be "${label}"`);
+  }
 }
 const enServicesData = files[pathOf(defaultLocale, "services")] as Services;
 assertSameKeys(categories, enServicesData.form.categories, "form.categories");
