@@ -1,0 +1,107 @@
+{
+  "hero": {
+    "label": "Services for businesses",
+    "title": "You run your business. The repetitive work gets done.",
+    "description": "I'm Elvin Sanchez, a software engineer based in Honduras. I don't sell you software to learn: I deliver the task done. Answering inquiries, sending quotes, taking orders, or updating your customers, working every day without you having to keep an eye on it.",
+    "cta": "Tell me which task takes most of your time"
+  },
+  "offers": {
+    "title": "Tasks I can take off your plate",
+    "items": [
+      {
+        "title": "Customers who find you and reach out",
+        "description": "Your services, hours, and location online, with a form that brings you organized inquiries. You only answer people who are already interested.",
+        "idealFor": "Repair shops, clinics, salons, and professional services"
+      },
+      {
+        "title": "Quotes without phone calls",
+        "description": "Customers browse products and availability and request a quote online. You get the complete request, ready to answer.",
+        "idealFor": "Hardware stores, shops, and distributors"
+      },
+      {
+        "title": "Orders and reservations that don't get lost",
+        "description": "Your menu always up to date, with orders and reservations that arrive written down instead of getting lost between calls and messages.",
+        "idealFor": "Restaurants, cafés, and bars"
+      },
+      {
+        "title": "Notifications and checks that run themselves",
+        "description": "Telling a customer their car is ready, reminding appointments, tracking inventory, or putting together the daily report. If a task repeats, I make it run on its own.",
+        "idealFor": "Any business with manual tasks"
+      }
+    ]
+  },
+  "process": {
+    "title": "How we work",
+    "steps": [
+      {
+        "title": "You tell me which task takes your time",
+        "description": "We talk about your day-to-day and pick the task that is most worth solving first. No commitment."
+      },
+      {
+        "title": "I propose the outcome",
+        "description": "I explain what will be solved, how long it takes, and what it costs, in plain words."
+      },
+      {
+        "title": "I leave it running",
+        "description": "I deliver a working solution, we test it with your real customers, and I stay available for adjustments."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "How much does it cost?",
+        "answer": "It depends on the task you want solved. After we talk, I send you a proposal with a fixed price for the outcome, no surprises."
+      },
+      {
+        "question": "How long does it take?",
+        "answer": "Simple tasks can be solved in a few weeks. Larger ones are delivered in stages so you see results early."
+      },
+      {
+        "question": "Do I have to learn new software?",
+        "answer": "No. The point is that the task gets done on its own. If there is something you need to check, I make it as simple as reading a message."
+      },
+      {
+        "question": "What happens after delivery?",
+        "answer": "I stay available for questions and adjustments. And if another task can be solved, we look at it together."
+      }
+    ]
+  },
+  "form": {
+    "title": "Tell me which task you want solved",
+    "description": "Fill out the form and I'll reply by email within 48 hours.",
+    "name": "Your name",
+    "business": "Business name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "category": "Type of business",
+    "service": "Which task do you want off your plate?",
+    "message": "How do you handle it today?",
+    "messagePlaceholder": "For example: customers call to ask for prices and we can't keep up.",
+    "choose": "Select an option",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "success": "Thank you! I got your message and will reply soon.",
+    "invalid": "Please check the highlighted fields and try again.",
+    "captcha": "We couldn't verify the submission. Reload the page and try again.",
+    "error": "The message could not be sent. Try again later or email me at emsanchez891@gmail.com.",
+    "categories": {
+      "auto-repair": "Auto repair",
+      "hardware-store": "Hardware store",
+      "restaurant": "Restaurant or food",
+      "retail": "Retail store",
+      "health": "Clinic or health",
+      "beauty": "Beauty or wellness",
+      "professional-services": "Professional services",
+      "other": "Other"
+    },
+    "services": {
+      "website": "Get found and contacted",
+      "catalog": "Quotes without phone calls",
+      "menu": "Orders and reservations",
+      "automation": "Notifications and repetitive tasks",
+      "other": "Another task"
+    }
+  }
+}
