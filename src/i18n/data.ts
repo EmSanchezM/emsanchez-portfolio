@@ -2,16 +2,19 @@ import { defaultLocale, locales, type Locale } from "@/i18n/ui";
 import type enEducation from "@/data/en/education.json";
 import type enExperiences from "@/data/en/profesional-experience.json";
 import type enProjects from "@/data/en/projects.json";
+import type enServices from "@/data/en/services.json";
+import { categories, services } from "@/server/contact";
 
 // English data defines the shape every locale must follow.
 export type Education = (typeof enEducation)[number];
 export type Experience = (typeof enExperiences)[number];
 export type Project = (typeof enProjects)[number];
+export type Services = typeof enServices;
 
-type DataFile = "education" | "profesional-experience" | "projects";
-const dataFiles: DataFile[] = ["education", "profesional-experience", "projects"];
+type DataFile = "education" | "profesional-experience" | "projects" | "services";
+const dataFiles: DataFile[] = ["education", "profesional-experience", "projects", "services"];
 
-const files = import.meta.glob<unknown[]>("../data/*/*.json", {
+const files = import.meta.glob<unknown>("../data/*/*.json", {
   eager: true,
   import: "default",
 });
@@ -59,6 +62,20 @@ for (const locale of locales) {
   }
 }
 
+// The form's options must be exactly the values /api/contact accepts, and the
+// English labels must match the labels the lead email uses.
+function assertSameKeys(expected: Record<string, string>, actual: Record<string, string>, where: string): void {
+  const want = Object.keys(expected).sort().join(",");
+  const got = Object.keys(actual).sort().join(",");
+  if (want !== got) throw new Error(`services form: ${where} keys must be ${want} (got ${got})`);
+  for (const [key, label] of Object.entries(expected)) {
+    if (actual[key] !== label) throw new Error(`services form: ${where}.${key} must be "${label}"`);
+  }
+}
+const enServicesData = files[pathOf(defaultLocale, "services")] as Services;
+assertSameKeys(categories, enServicesData.form.categories, "form.categories");
+assertSameKeys(services, enServicesData.form.services, "form.services");
+
 function load<T>(locale: Locale, file: DataFile): T[] {
   return files[pathOf(locale, file)] as T[];
 }
@@ -71,6 +88,9 @@ export const getExperiences = (locale: Locale) =>
 
 export const getProjects = (locale: Locale) =>
   load<Project>(locale, "projects");
+
+export const getServices = (locale: Locale) =>
+  files[pathOf(locale, "services")] as Services;
 
 // Static paths for detail pages; Astro.currentLocale is not available in getStaticPaths.
 export const getProjectPaths = (locale: Locale) =>

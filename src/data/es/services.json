@@ -1,0 +1,107 @@
+{
+  "hero": {
+    "label": "Servicios para negocios",
+    "title": "Usted atiende su negocio. Las tareas repetitivas quedan resueltas.",
+    "description": "Soy Elvin Sánchez, ingeniero de software en Honduras. No le vendo un programa para que aprenda a usarlo: le entrego la tarea resuelta. Responder consultas, enviar cotizaciones, tomar pedidos o avisar a sus clientes, funcionando todos los días sin que usted tenga que estar pendiente.",
+    "cta": "Cuénteme qué tarea le quita más tiempo"
+  },
+  "offers": {
+    "title": "Tareas que puedo quitarle de encima",
+    "items": [
+      {
+        "title": "Clientes que lo encuentran y le escriben",
+        "description": "Sus servicios, horarios y ubicación en internet, con un formulario que le trae las consultas ordenadas. Usted solo responde a quien ya está interesado.",
+        "idealFor": "Talleres, clínicas, salones y servicios profesionales"
+      },
+      {
+        "title": "Cotizaciones que salen sin llamadas",
+        "description": "Sus clientes revisan productos y disponibilidad y piden la cotización en línea. A usted le llega la solicitud completa, lista para responder.",
+        "idealFor": "Ferreterías, tiendas y distribuidoras"
+      },
+      {
+        "title": "Pedidos y reservas que no se pierden",
+        "description": "Su menú siempre al día, y los pedidos y reservas le llegan anotados en lugar de perderse entre llamadas y mensajes.",
+        "idealFor": "Restaurantes, cafeterías y bares"
+      },
+      {
+        "title": "Avisos y controles que se hacen solos",
+        "description": "Avisarle al cliente que su vehículo está listo, recordar citas, controlar inventario o armar el reporte del día. Si una tarea se repite, la dejo funcionando sola.",
+        "idealFor": "Cualquier negocio con tareas manuales"
+      }
+    ]
+  },
+  "process": {
+    "title": "Cómo trabajamos",
+    "steps": [
+      {
+        "title": "Me cuenta qué tarea le quita tiempo",
+        "description": "Conversamos sobre su día a día y elegimos la tarea que más le conviene resolver primero. Sin compromiso."
+      },
+      {
+        "title": "Le propongo el resultado",
+        "description": "Le explico qué va a quedar resuelto, en cuánto tiempo y a qué precio, en palabras simples."
+      },
+      {
+        "title": "Lo dejo funcionando",
+        "description": "Entrego la solución andando, la probamos con sus clientes reales y quedo disponible para ajustes."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Cuánto cuesta?",
+        "answer": "Depende de la tarea que quiera resolver. Después de conversar le envío una propuesta con precio cerrado por el resultado, sin sorpresas."
+      },
+      {
+        "question": "¿Cuánto tiempo toma?",
+        "answer": "Las tareas sencillas pueden quedar resueltas en pocas semanas. Las más grandes se entregan por etapas para que vea resultados pronto."
+      },
+      {
+        "question": "¿Tengo que aprender a usar un programa?",
+        "answer": "No. La idea es que la tarea se haga sola. Si hay algo que usted deba revisar, se lo dejo tan simple como leer un mensaje."
+      },
+      {
+        "question": "¿Qué pasa después de la entrega?",
+        "answer": "Quedo disponible para dudas y ajustes. Y si aparece otra tarea que se pueda resolver, la vemos juntos."
+      }
+    ]
+  },
+  "form": {
+    "title": "Cuénteme qué tarea quiere resolver",
+    "description": "Complete el formulario y le respondo por correo en menos de 48 horas.",
+    "name": "Su nombre",
+    "business": "Nombre del negocio",
+    "email": "Correo electrónico",
+    "phone": "Teléfono (opcional)",
+    "category": "Tipo de negocio",
+    "service": "¿Qué tarea quiere quitarse de encima?",
+    "message": "¿Cómo lo resuelve hoy?",
+    "messagePlaceholder": "Por ejemplo: los clientes llaman para preguntar precios y no damos abasto.",
+    "choose": "Seleccione una opción",
+    "submit": "Enviar mensaje",
+    "sending": "Enviando…",
+    "success": "¡Gracias! Recibí su mensaje y le responderé pronto.",
+    "invalid": "Revise los campos marcados e inténtelo de nuevo.",
+    "captcha": "No pudimos verificar el envío. Recargue la página e inténtelo de nuevo.",
+    "error": "No se pudo enviar el mensaje. Inténtelo más tarde o escríbame a emsanchez891@gmail.com.",
+    "categories": {
+      "auto-repair": "Taller automotriz",
+      "hardware-store": "Ferretería",
+      "restaurant": "Restaurante o comida",
+      "retail": "Tienda",
+      "health": "Clínica o salud",
+      "beauty": "Belleza o bienestar",
+      "professional-services": "Servicios profesionales",
+      "other": "Otro"
+    },
+    "services": {
+      "website": "Que me encuentren y me escriban",
+      "catalog": "Cotizaciones sin llamadas",
+      "menu": "Pedidos y reservas",
+      "automation": "Avisos y tareas repetitivas",
+      "other": "Otra tarea"
+    }
+  }
+}

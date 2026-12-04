@@ -13,6 +13,10 @@ const en = {
   "meta.resumeDescription":
     "Resume of Elvin Sanchez — Senior Software Engineer with 5+ years delivering fintech and e-commerce platforms across Latin America, the U.S., and Europe.",
 
+  "meta.servicesTitle": "Services for businesses | Elvin Sanchez",
+  "meta.servicesDescription":
+    "I take repetitive work off your plate: inquiries, quotes, orders, reservations, and customer updates, done every day without you watching over it.",
+
   "layout.skipLink": "Skip to main content",
 
   "nav.label": "Primary",
@@ -20,6 +24,7 @@ const en = {
   "nav.work": "Work",
   "nav.about": "About",
   "nav.contact": "Contact",
+  "nav.services": "Services",
   "nav.resume": "Resume",
   "nav.toggle": "Toggle navigation menu",
   "nav.switchLanguage": "Ver en español",
@@ -109,6 +114,10 @@ const es: Record<UIKey, string> = {
   "meta.resumeDescription":
     "Currículum de Elvin Sanchez — Ingeniero de software sénior con más de 5 años entregando plataformas fintech y de e-commerce en América Latina, Estados Unidos y Europa.",
 
+  "meta.servicesTitle": "Servicios para negocios | Elvin Sánchez",
+  "meta.servicesDescription":
+    "Le quito de encima las tareas repetitivas de su negocio: consultas, cotizaciones, pedidos, reservas y avisos a clientes, resueltos todos los días sin que usted esté pendiente.",
+
   "layout.skipLink": "Saltar al contenido principal",
 
   "nav.label": "Principal",
@@ -116,6 +125,7 @@ const es: Record<UIKey, string> = {
   "nav.work": "Proyectos",
   "nav.about": "Sobre mí",
   "nav.contact": "Contacto",
+  "nav.services": "Servicios",
   "nav.resume": "Currículum",
   "nav.toggle": "Abrir o cerrar el menú de navegación",
   "nav.switchLanguage": "View in English",

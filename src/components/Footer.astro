@@ -1,5 +1,5 @@
 ---
-import { getLocale, useTranslations } from "@/i18n/ui";
+import { getLocale, localizePath, useTranslations } from "@/i18n/ui";
 
 const locale = getLocale(Astro.currentLocale);
 const t = useTranslations(locale);
@@ -11,6 +11,7 @@ const t = useTranslations(locale);
       <span class="footer__logo">EMSANCHEZ</span>
     </div>
     <div class="footer__links">
+      <a href={localizePath(locale, "/services")} class="footer__link">{t("nav.services")}</a>
       <a href="https://www.linkedin.com/in/elvin-sanchez-medina" target="_blank" class="footer__link">LinkedIn</a>
       <a href="https://github.com/EmSanchezM" target="_blank" class="footer__link">GitHub</a>
       <a href="mailto:emsanchez891@gmail.com" class="footer__link">{t("contact.email")}</a>
